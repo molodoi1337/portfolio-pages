@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fcfcfb">
+<title>molodoi — портфолио разработчика</title>
+<meta name="description" content="«Бросаю» — дневник отказа от курения с входом по почте и оплатой подписки через Robokassa. Также в портфолио — мониторинг Авито и интерактивные сайты. Работы molodoi, разработчика веб-приложений и автоматизации.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8'/%3E%3Cpath fill='white' d='M4 23V10h5v13zm9 0V10h5v13zm9 0V10h5v13z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="design.css">
+</head>
+<body>
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+<symbol id="out" viewBox="0 0 20 20"><path d="M5 15 15 5M5 5h10v10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="send" viewBox="0 0 24 24"><path d="M20.96 3.88 2.71 10.97c-1.22.48-1.21 1.16-.22 1.47l4.68 1.46 10.87-6.86c.51-.32.95-.15.57.19l-8.8 7.94-.34 4.82c.49 0 .71-.23.98-.5l2.27-2.21 4.72 3.48c.87.48 1.5.22 1.72-.8l3.11-14.64c.32-1.28-.49-1.88-1.31-1.44Z" fill="currentColor"/></symbol>
+<symbol id="back" viewBox="0 0 20 20"><path d="M17 10H3m6.5-6.5L3 10l6.5 6.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" fill="none"/></symbol>
+<symbol id="mark" viewBox="0 0 44 32"><g fill="currentColor" transform="translate(9 2) skewX(-17)"><rect width="9" height="28" rx="1.7"/><rect width="9" height="28" x="12" rx="1.7"/><rect width="9" height="28" x="24" rx="1.7"/></g></symbol>
+</svg>
+<header>
+  <a class="brand" href="#home" aria-label="molodoi, главная"><svg><use href="#mark"/></svg>molodoi</a>
+  <nav><button id="bio" aria-haspopup="dialog">Обо мне</button><a class="git" href="https://github.com/molodoi1337" target="_blank" rel="noopener">GitHub<svg><use href="#out"/></svg></a><a class="ink" href="https://t.me/molodoiProg" target="_blank" rel="noopener"><svg><use href="#send"/></svg>Написать</a></nav>
+</header>
+<main id="home">
+  <div class="intro">
+    <h1><span>Мои проекты</span><span>на трёх дискетах.</span></h1>
+    <p><button id="featured"><strong>Бросаю ↗</strong> Вход по коду из письма и оплата подписки</button></p>
+  </div>
+  <div class="collection" aria-label="Выберите проект">
+    <a class="disk" id="blue" href="#brosayu" aria-label="Бросаю, дневник отказа от курения" aria-keyshortcuts="1"><div class="float"><div class="material"></div></div></a>
+    <a class="disk" id="black" href="#parser" aria-label="Парсер Авито, мониторинг объявлений" aria-keyshortcuts="2"><div class="float"><div class="material"></div></div></a>
+    <a class="disk" id="orange" href="#web" aria-label="Веб-проекты, сайт и CRM, склад, WebGL" aria-keyshortcuts="3"><div class="float"><div class="material"></div></div></a>
+  </div>
+  <div class="guide"><span>Выберите дискету</span><span class="keys">или нажмите <button aria-label="Бросаю"><kbd>1</kbd></button> <button aria-label="Парсер Авито"><kbd>2</kbd></button> <button aria-label="Сайты"><kbd>3</kbd></button></span></div>
+</main>
+<main id="case" hidden></main>
+<div id="transition" hidden aria-hidden="true"><div class="raster"></div><div class="wire"></div><i></i></div>
+<dialog id="about" aria-label="О разработчике">
+  <form method="dialog"><button class="dismiss" aria-label="Закрыть">×</button></form>
+  <svg class="bio-mark"><use href="#mark"/></svg>
+  <h2>Привет, я molodoi.</h2>
+  <p>Делаю веб-приложения и автоматизирую рутину. Использую ИИ в работе с кодом, проверяю изменения тестами и довожу проекты до запуска.</p>
+  <p>Мой главный проект — «Бросаю». Я связал дневник с личным кабинетом, настроил отправку кодов на почту, подключил Robokassa и добавил синхронизацию офлайн-записей. Ещё я сделал парсер Авито для поиска телефонов по описанию неисправностей.</p>
+  <p>Открыт к предложениям по разработке с ИИ.</p>
+  <div class="actions"><a class="ink" href="https://t.me/molodoiProg" target="_blank" rel="noopener"><svg><use href="#send"/></svg>@molodoiProg</a><a href="https://github.com/molodoi1337" target="_blank" rel="noopener">GitHub<svg><use href="#out"/></svg></a></div>
+</dialog>
+<script src="disks.js"></script>
+<script src="app.js"></script>
+</body></html>
